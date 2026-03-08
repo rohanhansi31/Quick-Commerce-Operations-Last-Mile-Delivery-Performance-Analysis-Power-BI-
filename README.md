@@ -1,0 +1,2 @@
+# Quick-Commerce-Operations-Last-Mile-Delivery-Performance-Analysis-Power-BI-
+• Analyzed 100,000+ quick commerce orders to assess delivery efficiency and customer ratings. • Built an interactive Power BI dashboard tracking key KPIs including Delivery time, On-time delivery %, and Total orders. • Conducted company-wise analysis (Blinkit, JioMart, Swiggy Instamart) to compare delivery speed and service performance.
